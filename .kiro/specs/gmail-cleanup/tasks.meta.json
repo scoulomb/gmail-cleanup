@@ -1,0 +1,387 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Project scaffolding": [
+      {
+        "executionId": "fc598baa-5f8d-42da-b959-071303731121",
+        "chatSessionId": "sess_77ad2dd0-e0c5-4185-95aa-f1b91918afb5",
+        "timestamp": 1796225802430
+      },
+      {
+        "executionId": "fc598baa-5f8d-42da-b959-071303731121",
+        "chatSessionId": "sess_77ad2dd0-e0c5-4185-95aa-f1b91918afb5",
+        "timestamp": 1796225826705
+      }
+    ],
+    "2.1 Implement `get_service` with scope `https://mail.google.com/`, token refresh, scope check, owner-only token file": [
+      {
+        "executionId": "9fdce001-2cae-4ef7-8a2a-cc7ade940094",
+        "chatSessionId": "sess_cb3ca611-1cd7-480e-a88d-ae187685e252",
+        "timestamp": 1796225857324
+      },
+      {
+        "executionId": "9fdce001-2cae-4ef7-8a2a-cc7ade940094",
+        "chatSessionId": "sess_cb3ca611-1cd7-480e-a88d-ae187685e252",
+        "timestamp": 1796225896230
+      }
+    ],
+    "2.2 Exit with a clear message when non-interactive and no valid token exists": [
+      {
+        "executionId": "9fdce001-2cae-4ef7-8a2a-cc7ade940094",
+        "chatSessionId": "sess_cb3ca611-1cd7-480e-a88d-ae187685e252",
+        "timestamp": 1796225896738
+      },
+      {
+        "executionId": "9fdce001-2cae-4ef7-8a2a-cc7ade940094",
+        "chatSessionId": "sess_cb3ca611-1cd7-480e-a88d-ae187685e252",
+        "timestamp": 1796225970336
+      }
+    ],
+    "2. OAuth and service setup": [
+      {
+        "executionId": "9fdce001-2cae-4ef7-8a2a-cc7ade940094",
+        "chatSessionId": "sess_cb3ca611-1cd7-480e-a88d-ae187685e252",
+        "timestamp": 1796225970368
+      }
+    ],
+    "3. Resilient API calls": [
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796225977735
+      },
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796225981617
+      },
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796226029402
+      }
+    ],
+    "4.1 `iter_pages` generator: `maxResults=500`, IDs only, follows `nextPageToken`": [
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796225977760
+      },
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796226031092
+      },
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796226068149
+      }
+    ],
+    "4.2 `run_pass`: buffer IDs, call `messages.batchDelete` in batches of 1000, flush remainder": [
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796225977807
+      },
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796226070242
+      },
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796226116077
+      }
+    ],
+    "4.3 Repeat passes until one deletes nothing (with a max pass cap)": [
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796225977829
+      },
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796226118901
+      },
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796226136351
+      }
+    ],
+    "5. Dry run and safety": [
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796225977854
+      },
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796226138003
+      },
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796226171187
+      }
+    ],
+    "6. Observability": [
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796225977880
+      },
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796226172659
+      },
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796226260370
+      }
+    ],
+    "7. Documentation": [
+      {
+        "executionId": "ff38a06e-ffe1-4a63-b1ad-823a06829a03",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232062175
+      },
+      {
+        "executionId": "ff38a06e-ffe1-4a63-b1ad-823a06829a03",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232075019
+      },
+      {
+        "executionId": "149a98ab-4a20-4e22-9faa-b877b4c70c52",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232117292
+      },
+      {
+        "executionId": "149a98ab-4a20-4e22-9faa-b877b4c70c52",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232219458
+      },
+      {
+        "executionId": "454704fb-bb25-4221-871d-fc5d7702e40f",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232364061
+      },
+      {
+        "executionId": "454704fb-bb25-4221-871d-fc5d7702e40f",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232388020
+      },
+      {
+        "executionId": "ac57cb17-c370-4627-8208-99f69ed23321",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232684495
+      },
+      {
+        "executionId": "ac57cb17-c370-4627-8208-99f69ed23321",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232699928
+      },
+      {
+        "executionId": "ed47bfa4-b902-4b44-bc33-289b4c934e99",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232841083
+      },
+      {
+        "executionId": "ed47bfa4-b902-4b44-bc33-289b4c934e99",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232872516
+      }
+    ],
+    "8.1 Dry-run count matches the Gmail UI search for the effective query": [
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796225977935
+      }
+    ],
+    "8.2 `--execute` on a small test set deletes only matching mail, Trash stays empty": [
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796225977971
+      }
+    ],
+    "8.3 Second run reports 0 matches": [
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796225977995
+      }
+    ],
+    "8.4 Run on 10,000+ matches completes in one run": [
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796225978017
+      }
+    ],
+    "9. Unit tests with a mocked Gmail service": [
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796225978039
+      },
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796226328349
+      },
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796226364189
+      }
+    ],
+    "10. Schedule": [
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796225978057
+      }
+    ],
+    "4. Streaming listing and deletion": [
+      {
+        "executionId": "ca79b700-4323-4a79-9ef8-0ed7d18f467d",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796226136381
+      }
+    ],
+    "11.1 Use `older_than:30d` in `QUERY`, applied to the whole query": [
+      {
+        "executionId": "149a98ab-4a20-4e22-9faa-b877b4c70c52",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232208686
+      }
+    ],
+    "11.2 Update the README scope, query and glossary wording to 30 days": [
+      {
+        "executionId": "149a98ab-4a20-4e22-9faa-b877b4c70c52",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232208790
+      }
+    ],
+    "11. Age cutoff of 30 days": [
+      {
+        "executionId": "149a98ab-4a20-4e22-9faa-b877b4c70c52",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232208836
+      }
+    ],
+    "12.1 Add `TRASH_QUERY` (`in:trash`) and an `include_spam_trash` flag on `iter_pages`, `run_pass`, `run_until_empty`, `dry_run` and `count_matches`, sent only for the Trash step": [
+      {
+        "executionId": "149a98ab-4a20-4e22-9faa-b877b4c70c52",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232209442
+      }
+    ],
+    "12.2 Dry run: after the normal dry run, print the Trash header, count and sample, delete nothing": [
+      {
+        "executionId": "149a98ab-4a20-4e22-9faa-b877b4c70c52",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232210140
+      }
+    ],
+    "12.3 With `--execute`: after the normal cleanup, permanently delete Trash with its own header and `Trash Summary:` line, and sum failures for the exit code": [
+      {
+        "executionId": "149a98ab-4a20-4e22-9faa-b877b4c70c52",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232211141
+      }
+    ],
+    "12.4 Unit tests for flag-off behavior, flag forwarding and Trash failures": [
+      {
+        "executionId": "149a98ab-4a20-4e22-9faa-b877b4c70c52",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232211883
+      }
+    ],
+    "12. Empty Trash option (`--empty-trash`)": [
+      {
+        "executionId": "149a98ab-4a20-4e22-9faa-b877b4c70c52",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232211908
+      }
+    ],
+    "13.1 Add `--top-senders`, `--top-query`, `--top-n`, `--top-limit` and the argparse rejection rules (with `--execute` or `--empty-trash`, options without `--top-senders`, non-positive values)": [
+      {
+        "executionId": "149a98ab-4a20-4e22-9faa-b877b4c70c52",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232212914
+      }
+    ],
+    "13.2 `top_senders`: metadata-only `From` fetches in batches of 10, paced at 1 s per batch, shrink-on-throttle (floor 5) with bounded retry rounds, `--top-limit` cap": [
+      {
+        "executionId": "149a98ab-4a20-4e22-9faa-b877b4c70c52",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232213326
+      }
+    ],
+    "13.3 `report_top_senders`: address and domain tables, progress on stderr, exit 1 if any fetch failed": [
+      {
+        "executionId": "149a98ab-4a20-4e22-9faa-b877b4c70c52",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232215312
+      }
+    ],
+    "13.4 Unit tests for counting, limit, 429 retry, failed fetches, read-only guarantee and CLI rejection": [
+      {
+        "executionId": "149a98ab-4a20-4e22-9faa-b877b4c70c52",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232215970
+      }
+    ],
+    "13. Top senders report (`--top-senders`)": [
+      {
+        "executionId": "149a98ab-4a20-4e22-9faa-b877b4c70c52",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232216010
+      }
+    ],
+    "14.1 Define the `SENDER_DOMAINS` tuple (25 domains found with `--top-senders`)": [
+      {
+        "executionId": "149a98ab-4a20-4e22-9faa-b877b4c70c52",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232216954
+      }
+    ],
+    "14.2 Build `QUERY` with the `from:(...)` branch OR'd with the category branch, category exclusions inside the category branch only": [
+      {
+        "executionId": "149a98ab-4a20-4e22-9faa-b877b4c70c52",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232217616
+      }
+    ],
+    "14.3 Unit tests for the query shape (exclusions placement, cutoff and safety exclusions on the whole query)": [
+      {
+        "executionId": "149a98ab-4a20-4e22-9faa-b877b4c70c52",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232218636
+      }
+    ],
+    "14.4 README sender list, refresh instructions and `from:domain` caveats": [
+      {
+        "executionId": "149a98ab-4a20-4e22-9faa-b877b4c70c52",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232219044
+      }
+    ],
+    "14. Sender domain list in the query (`SENDER_DOMAINS`)": [
+      {
+        "executionId": "149a98ab-4a20-4e22-9faa-b877b4c70c52",
+        "chatSessionId": "sess_1809d059-f401-4ce4-b251-3ec9ff8d16d8",
+        "timestamp": 1796232219080
+      }
+    ]
+  }
+}
